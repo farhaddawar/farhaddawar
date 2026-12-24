@@ -1,0 +1,64 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 208" width="900" height="208" role="img" aria-label="Farhad Khan - Dawar Network">
+  <defs>
+    <linearGradient id="hdrBg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#141414" />
+      <stop offset="100%" stop-color="#0D0D0D" />
+    </linearGradient>
+    <linearGradient id="quadLine" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#EA4335" />
+      <stop offset="33%" stop-color="#FBBC05" />
+      <stop offset="66%" stop-color="#34A853" />
+      <stop offset="100%" stop-color="#4285F4" />
+    </linearGradient>
+    <style>
+      .s { font-family: 'Segoe UI', -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif; }
+      .m { font-family: 'JetBrains Mono', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; }
+      .q1 { animation: qPulse 3.6s ease-in-out infinite; }
+      .q2 { animation: qPulse 3.6s ease-in-out 0.9s infinite; }
+      .q3 { animation: qPulse 3.6s ease-in-out 1.8s infinite; }
+      .q4 { animation: qPulse 3.6s ease-in-out 2.7s infinite; }
+      .dot { animation: blink 2s ease-in-out infinite; }
+      .flow { stroke-dasharray: 10 8; animation: dash 2.2s linear infinite; }
+      @keyframes qPulse { 0%, 100% { opacity: 1; } 50% { opacity: 0.55; } }
+      @keyframes blink { 0%, 100% { opacity: 1; } 50% { opacity: 0.28; } }
+      @keyframes dash { from { stroke-dashoffset: 36; } to { stroke-dashoffset: 0; } }
+    </style>
+  </defs>
+
+  <rect x="0.75" y="0.75" width="898.5" height="206.5" rx="22" fill="url(#hdrBg)" stroke="#333333" stroke-width="1.5" />
+
+  <!-- Dawar 4-Color Quad Emblem (exact SafeX top-left motif) -->
+  <rect x="26" y="24" width="54" height="54" rx="15" fill="#1E1E1E" stroke="#333333" stroke-width="1.2" />
+  <rect x="36" y="34" width="15" height="15" rx="4.5" fill="#EA4335" class="q1" />
+  <rect x="55" y="34" width="15" height="15" rx="4.5" fill="#4285F4" class="q2" />
+  <rect x="36" y="53" width="15" height="15" rx="4.5" fill="#FBBC05" class="q3" />
+  <rect x="55" y="53" width="15" height="15" rx="4.5" fill="#34A853" class="q4" />
+
+  <!-- Name & Role -->
+  <text x="96" y="48" class="s" font-size="27" font-weight="800" fill="#FFFFFF" letter-spacing="-0.4">Farhad Khan</text>
+  <text x="96" y="71" class="s" font-size="13" font-weight="600" fill="#A3A3A3">Full-Stack Mobile Engineer  |  Cybersecurity Practitioner  |  Founder, Dawar Network</text>
+
+  <!-- Right SafeX-Style Verified Green Pill -->
+  <rect x="652" y="28" width="222" height="36" rx="18" fill="#16261B" stroke="#34A853" stroke-opacity="0.55" stroke-width="1.2" />
+  <circle cx="672" cy="46" r="9" fill="#34A853" />
+  <path d="M668 46.2 L670.8 49 L676.2 43.2" fill="none" stroke="#FFFFFF" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+  <text x="690" y="50" class="m" font-size="11.2" font-weight="700" fill="#86EFAC">D-U-N-S &amp; FBR VERIFIED</text>
+
+  <!-- Bio Copy -->
+  <text x="28" y="112" class="s" font-size="13.5" fill="#D4D4D4">Architecting production Android security suites, Laravel APIs, and censorship-resistant VPN infrastructure</text>
+  <text x="28" y="133" class="s" font-size="13.5" fill="#A3A3A3">under Dawar Network. Shipping end-to-end systems from native Kotlin services to hardened Linux servers.</text>
+
+  <!-- Bottom Animated Telemetry Strip -->
+  <rect x="26" y="156" width="848" height="32" rx="10" fill="#1B1B1B" stroke="#2C2C2C" stroke-width="1" />
+  <circle cx="44" cy="172" r="4" fill="#34A853" class="dot" />
+  <text x="56" y="176" class="m" font-size="11" font-weight="600" fill="#E5E5E5">5 LIVE PLAY APPS</text>
+
+  <line x1="188" y1="172" x2="365" y2="172" stroke="#2E2E2E" stroke-width="2" />
+  <line x1="188" y1="172" x2="365" y2="172" stroke="url(#quadLine)" stroke-width="2" class="flow" />
+
+  <text x="382" y="176" class="m" font-size="11" font-weight="600" fill="#4285F4">FLUTTER + KOTLIN</text>
+  <text x="515" y="176" class="m" font-size="11" fill="#808080">|</text>
+  <text x="530" y="176" class="m" font-size="11" font-weight="600" fill="#EA4335">LARAVEL + XRAY</text>
+  <text x="646" y="176" class="m" font-size="11" fill="#808080">|</text>
+  <text x="661" y="176" class="m" font-size="11" font-weight="600" fill="#FBBC05">GOOGLE PLAY DEV  &#x2192;</text>
+</svg>

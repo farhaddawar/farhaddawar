@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 290 188" width="290" height="188" role="img" aria-label="Wazir VPN - Live App on Playstore">
+  <defs>
+    <style>
+      .s { font-family: 'Segoe UI', -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif; }
+      .m { font-family: 'JetBrains Mono', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; }
+      .pulse { animation: p 2.4s ease-in-out infinite; }
+      @keyframes p { 0%, 100% { opacity: 1; } 50% { opacity: 0.3; } }
+    </style>
+  </defs>
+  <rect x="0.75" y="0.75" width="288.5" height="186.5" rx="20" fill="#262626" stroke="#333333" stroke-width="1.3" />
+
+  <!-- Circular Colored Icon Badge (Exact SafeX Quick-Action Style) -->
+  <circle cx="38" cy="38" r="20" fill="#EA4335" />
+  <path d="M38 28 L46 31.5 V38.5 C46 43.8 42.6 47.6 38 49.5 C33.4 47.6 30 43.8 30 38.5 V31.5 Z" fill="none" stroke="#FFFFFF" stroke-width="2" stroke-linejoin="round" />
+
+  <!-- Live App on Playstore Pill -->
+  <rect x="108" y="24" width="166" height="26" rx="13" fill="#18271D" stroke="#34A853" stroke-opacity="0.45" stroke-width="1" />
+  <circle cx="122" cy="37" r="3.5" fill="#34A853" class="pulse" />
+  <text x="131" y="41" class="m" font-size="9.5" font-weight="700" fill="#86EFAC">Live App on Playstore</text>
+
+  <!-- App Name & Package -->
+  <text x="20" y="86" class="s" font-size="18.5" font-weight="800" fill="#FFFFFF">Wazir VPN</text>
+  <text x="20" y="105" class="m" font-size="10.5" fill="#EA4335">com.dawar.wazirvpn</text>
+
+  <!-- Tagline -->
+  <text x="20" y="128" class="s" font-size="12" fill="#A3A3A3">Lightweight, ad-free V2Ray/Xray client</text>
+  <text x="20" y="145" class="s" font-size="12" fill="#A3A3A3">with GetX, privacy IDs &amp; Play Billing.</text>
+
+  <!-- Footer Stack & GET CTA -->
+  <rect x="20" y="156" width="60" height="20" rx="6" fill="#1C1C1C" stroke="#333333" stroke-width="1" />
+  <text x="50" y="170" text-anchor="middle" class="m" font-size="9.5" fill="#D4D4D4">Flutter</text>
+
+  <rect x="86" y="156" width="66" height="20" rx="6" fill="#1C1C1C" stroke="#333333" stroke-width="1" />
+  <text x="119" y="170" text-anchor="middle" class="m" font-size="9.5" fill="#D4D4D4">V2Ray</text>
+
+  <text x="270" y="170" text-anchor="end" class="s" font-size="11.5" font-weight="700" fill="#FFFFFF">GET &#x2197;</text>
+</svg>

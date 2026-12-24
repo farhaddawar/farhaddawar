@@ -1,0 +1,60 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 442 216" width="442" height="216" role="img" aria-label="Dawar VPN - Live App on Playstore">
+  <defs>
+    <linearGradient id="blueCard" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#4A8DF8" />
+      <stop offset="100%" stop-color="#1D4ED8" />
+    </linearGradient>
+    <style>
+      .s { font-family: 'Segoe UI', -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif; }
+      .m { font-family: 'JetBrains Mono', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; }
+      .spin { animation: slowRot 20s linear infinite; transform-origin: 368px 86px; }
+      .pulse { animation: p 2.2s ease-in-out infinite; }
+      @keyframes slowRot { from { transform: rotate(0deg); } to { transform: rotate(360deg); } }
+      @keyframes p { 0%, 100% { opacity: 1; } 50% { opacity: 0.35; } }
+    </style>
+  </defs>
+
+  <rect x="0.75" y="0.75" width="440.5" height="214.5" rx="22" fill="url(#blueCard)" stroke="#7BB0FF" stroke-opacity="0.38" stroke-width="1.2" />
+
+  <!-- Large Soft Watermark Globe Silhouette (Exact SafeX VPN Card Motif) -->
+  <g class="spin" opacity="0.16">
+    <circle cx="368" cy="86" r="58" fill="none" stroke="#FFFFFF" stroke-width="6" />
+    <ellipse cx="368" cy="86" rx="28" ry="58" fill="none" stroke="#FFFFFF" stroke-width="4" />
+    <line x1="310" y1="86" x2="426" y2="86" stroke="#FFFFFF" stroke-width="4" />
+    <line x1="320" y1="56" x2="416" y2="56" stroke="#FFFFFF" stroke-width="3" />
+    <line x1="320" y1="116" x2="416" y2="116" stroke="#FFFFFF" stroke-width="3" />
+  </g>
+
+  <!-- Top Left Translucent Icon Tile -->
+  <rect x="22" y="20" width="46" height="46" rx="14" fill="#000000" fill-opacity="0.22" />
+  <circle cx="45" cy="43" r="11" fill="none" stroke="#FFFFFF" stroke-width="2" />
+  <ellipse cx="45" cy="43" rx="5.2" ry="11" fill="none" stroke="#FFFFFF" stroke-width="1.6" />
+  <line x1="34" y1="43" x2="56" y2="43" stroke="#FFFFFF" stroke-width="1.6" />
+
+  <!-- Top Right Live App on Playstore Pill -->
+  <rect x="234" y="24" width="186" height="28" rx="14" fill="#000000" fill-opacity="0.28" stroke="#FFFFFF" stroke-opacity="0.24" stroke-width="1" />
+  <circle cx="250" cy="38" r="4" fill="#86EFAC" class="pulse" />
+  <text x="261" y="42" class="m" font-size="10.2" font-weight="700" fill="#FFFFFF">Live App on Playstore</text>
+
+  <!-- Title & Package -->
+  <text x="24" y="102" class="s" font-size="25" font-weight="800" fill="#FFFFFF">Dawar VPN</text>
+  <rect x="164" y="83" width="154" height="22" rx="7" fill="#000000" fill-opacity="0.24" />
+  <text x="241" y="98" text-anchor="middle" class="m" font-size="10.5" font-weight="600" fill="#DBEAFE">com.dawar.dawarvpn</text>
+
+  <!-- Subtitle -->
+  <text x="24" y="128" class="s" font-size="13" font-weight="500" fill="#EFF6FF">Flagship stealth VPN (VLESS, XTLS-Reality, Hysteria 2)</text>
+  <text x="24" y="147" class="s" font-size="13" font-weight="500" fill="#DBEAFE">with offline GeoJSON map, DNS ad blocker &amp; P2P wallet.</text>
+
+  <!-- Bottom Chips -->
+  <rect x="24" y="168" width="66" height="24" rx="8" fill="#000000" fill-opacity="0.24" />
+  <text x="57" y="184" text-anchor="middle" class="m" font-size="10.5" font-weight="600" fill="#FFFFFF">Flutter</text>
+
+  <rect x="97" y="168" width="58" height="24" rx="8" fill="#000000" fill-opacity="0.24" />
+  <text x="126" y="184" text-anchor="middle" class="m" font-size="10.5" font-weight="600" fill="#FFFFFF">Xray</text>
+
+  <rect x="162" y="168" width="68" height="24" rx="8" fill="#000000" fill-opacity="0.24" />
+  <text x="196" y="184" text-anchor="middle" class="m" font-size="10.5" font-weight="600" fill="#FFFFFF">Laravel</text>
+
+  <rect x="332" y="166" width="88" height="28" rx="14" fill="#FFFFFF" />
+  <text x="376" y="184" text-anchor="middle" class="s" font-size="11.5" font-weight="800" fill="#1D4ED8">OPEN  &#x2197;</text>
+</svg>

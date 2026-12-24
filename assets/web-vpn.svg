@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 290 104" width="290" height="104" role="img" aria-label="Dawar VPN - dawarvpn.com">
+  <defs>
+    <style>
+      .s { font-family: 'Segoe UI', -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif; }
+      .m { font-family: 'JetBrains Mono', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; }
+    </style>
+  </defs>
+  <rect x="0.75" y="0.75" width="288.5" height="102.5" rx="18" fill="#262626" stroke="#333333" stroke-width="1.2" />
+  <rect x="16" y="16" width="42" height="42" rx="12" fill="#34A853" fill-opacity="0.18" stroke="#34A853" stroke-opacity="0.45" stroke-width="1" />
+  <path d="M37 26 L46 30 V37.5 C46 43 42.2 46.8 37 48.8 C31.8 46.8 28 43 28 37.5 V30 Z" fill="none" stroke="#34A853" stroke-width="2" stroke-linejoin="round" />
+  <text x="72" y="34" class="s" font-size="16" font-weight="800" fill="#FFFFFF">Dawar VPN</text>
+  <text x="72" y="53" class="m" font-size="11" font-weight="600" fill="#34A853">dawarvpn.com</text>
+  <text x="18" y="84" class="s" font-size="11.8" fill="#A3A3A3">Official Privacy &amp; Stealth VPN Site</text>
+  <text x="272" y="34" text-anchor="end" class="s" font-size="14" font-weight="700" fill="#A3A3A3">&#x2197;</text>
+</svg>

@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 192" width="900" height="192" role="img" aria-label="Security and Engineering Focus">
+  <defs>
+    <style>
+      .s { font-family: 'Segoe UI', -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif; }
+      .m { font-family: 'JetBrains Mono', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; }
+      .p1 { animation: gp 3s ease-in-out infinite; }
+      .p2 { animation: gp 3s ease-in-out 1s infinite; }
+      .p3 { animation: gp 3s ease-in-out 2s infinite; }
+      @keyframes gp { 0%, 100% { opacity: 1; } 50% { opacity: 0.35; } }
+    </style>
+  </defs>
+
+  <rect x="0.75" y="0.75" width="898.5" height="190.5" rx="22" fill="#0D0D0D" stroke="#333333" stroke-width="1.3" />
+
+  <!-- Tile 1: Mobile & Native Security (Blue) -->
+  <rect x="14" y="14" width="282" height="164" rx="16" fill="#262626" stroke="#333333" stroke-width="1.1" />
+  <rect x="30" y="14" width="74" height="3.5" rx="1.75" fill="#4285F4" class="p1" />
+  <text x="30" y="40" class="m" font-size="10" font-weight="700" fill="#4285F4">01 | MOBILE SECURITY</text>
+  <text x="30" y="64" class="s" font-size="15.5" font-weight="800" fill="#FFFFFF">Mobile &amp; Native Security</text>
+  <text x="30" y="92" class="s" font-size="12" fill="#D4D4D4">+ Android VpnService &amp; Kotlin</text>
+  <text x="30" y="114" class="s" font-size="12" fill="#D4D4D4">+ Device Admin &amp; Anti-Theft Guards</text>
+  <text x="30" y="136" class="s" font-size="12" fill="#D4D4D4">+ R8 / ProGuard Hardening</text>
+  <text x="30" y="158" class="s" font-size="12" fill="#D4D4D4">+ Privacy-First Local Telemetry</text>
+
+  <!-- Tile 2: Stealth Networking & VPN (Green) -->
+  <rect x="309" y="14" width="282" height="164" rx="16" fill="#262626" stroke="#333333" stroke-width="1.1" />
+  <rect x="325" y="14" width="74" height="3.5" rx="1.75" fill="#34A853" class="p2" />
+  <text x="325" y="40" class="m" font-size="10" font-weight="700" fill="#34A853">02 | ANTI-CENSORSHIP</text>
+  <text x="325" y="64" class="s" font-size="15.5" font-weight="800" fill="#FFFFFF">Networking &amp; Stealth VPN</text>
+  <text x="325" y="92" class="s" font-size="12" fill="#D4D4D4">+ Xray / V2Ray Server Ops (3X-UI)</text>
+  <text x="325" y="114" class="s" font-size="12" fill="#D4D4D4">+ VLESS, XTLS-Reality &amp; Hysteria 2</text>
+  <text x="325" y="136" class="s" font-size="12" fill="#D4D4D4">+ Traffic Obfuscation &amp; Routing</text>
+  <text x="325" y="158" class="s" font-size="12" fill="#D4D4D4">+ Linux VPS Relay &amp; Bridge Nodes</text>
+
+  <!-- Tile 3: Backend Architecture (Red) -->
+  <rect x="604" y="14" width="282" height="164" rx="16" fill="#262626" stroke="#333333" stroke-width="1.1" />
+  <rect x="620" y="14" width="74" height="3.5" rx="1.75" fill="#EA4335" class="p3" />
+  <text x="620" y="40" class="m" font-size="10" font-weight="700" fill="#EA4335">03 | BACKEND SYSTEMS</text>
+  <text x="620" y="64" class="s" font-size="15.5" font-weight="800" fill="#FFFFFF">Backend Architecture</text>
+  <text x="620" y="92" class="s" font-size="12" fill="#D4D4D4">+ Laravel REST APIs &amp; Sanctum</text>
+  <text x="620" y="114" class="s" font-size="12" fill="#D4D4D4">+ Spatie RBAC &amp; Control Panels</text>
+  <text x="620" y="136" class="s" font-size="12" fill="#D4D4D4">+ Parallel FCM Push (curl_multi)</text>
+  <text x="620" y="158" class="s" font-size="12" fill="#D4D4D4">+ Hardened Linux Deployments</text>
+</svg>

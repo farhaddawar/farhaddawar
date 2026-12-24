@@ -1,0 +1,55 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 442 216" width="442" height="216" role="img" aria-label="SafeX - Live App on Playstore">
+  <defs>
+    <linearGradient id="redCard" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#F04A3C" />
+      <stop offset="100%" stop-color="#B91C1C" />
+    </linearGradient>
+    <style>
+      .s { font-family: 'Segoe UI', -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif; }
+      .m { font-family: 'JetBrains Mono', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; }
+      .wm { animation: floatWm 5s ease-in-out infinite; }
+      .pulse { animation: p 2.2s ease-in-out infinite; }
+      @keyframes floatWm { 0%, 100% { transform: translateY(0px); } 50% { transform: translateY(-5px); } }
+      @keyframes p { 0%, 100% { opacity: 1; } 50% { opacity: 0.35; } }
+    </style>
+  </defs>
+
+  <rect x="0.75" y="0.75" width="440.5" height="214.5" rx="22" fill="url(#redCard)" stroke="#FF6B5E" stroke-opacity="0.35" stroke-width="1.2" />
+
+  <!-- Large Soft Watermark Shield Silhouette (SafeX Hero Style) -->
+  <g class="wm" opacity="0.16">
+    <path d="M362 18 L414 38 V88 C414 126 391 154 362 166 C333 154 310 126 310 88 V38 Z" fill="#FFFFFF" />
+  </g>
+
+  <!-- Top Left Translucent Icon Tile -->
+  <rect x="22" y="20" width="46" height="46" rx="14" fill="#000000" fill-opacity="0.22" />
+  <path d="M45 31 L56 35.5 V45.5 C56 52.5 51.3 57.8 45 60 C38.7 57.8 34 52.5 34 45.5 V35.5 Z" fill="none" stroke="#FFFFFF" stroke-width="2.2" stroke-linejoin="round" />
+  <path d="M41 45.5 L44 48.5 L49.5 42.5" fill="none" stroke="#FFFFFF" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" />
+
+  <!-- Top Right Live App on Playstore Pill -->
+  <rect x="234" y="24" width="186" height="28" rx="14" fill="#000000" fill-opacity="0.28" stroke="#FFFFFF" stroke-opacity="0.24" stroke-width="1" />
+  <circle cx="250" cy="38" r="4" fill="#86EFAC" class="pulse" />
+  <text x="261" y="42" class="m" font-size="10.2" font-weight="700" fill="#FFFFFF">Live App on Playstore</text>
+
+  <!-- Title & Package -->
+  <text x="24" y="102" class="s" font-size="25" font-weight="800" fill="#FFFFFF">SafeX</text>
+  <rect x="106" y="83" width="132" height="22" rx="7" fill="#000000" fill-opacity="0.24" />
+  <text x="172" y="98" text-anchor="middle" class="m" font-size="10.5" font-weight="600" fill="#FFE4E2">com.dawar.safex</text>
+
+  <!-- Subtitle -->
+  <text x="24" y="128" class="s" font-size="13" font-weight="500" fill="#FFF1F0">All-in-one Android security suite: V2Ray VPN,</text>
+  <text x="24" y="147" class="s" font-size="13" font-weight="500" fill="#FFE4E2">Anti-Theft Guard, Women Safety SOS &amp; Spyware Audit.</text>
+
+  <!-- Bottom Chips -->
+  <rect x="24" y="168" width="66" height="24" rx="8" fill="#000000" fill-opacity="0.24" />
+  <text x="57" y="184" text-anchor="middle" class="m" font-size="10.5" font-weight="600" fill="#FFFFFF">Flutter</text>
+
+  <rect x="97" y="168" width="62" height="24" rx="8" fill="#000000" fill-opacity="0.24" />
+  <text x="128" y="184" text-anchor="middle" class="m" font-size="10.5" font-weight="600" fill="#FFFFFF">Kotlin</text>
+
+  <rect x="166" y="168" width="68" height="24" rx="8" fill="#000000" fill-opacity="0.24" />
+  <text x="200" y="184" text-anchor="middle" class="m" font-size="10.5" font-weight="600" fill="#FFFFFF">Laravel</text>
+
+  <rect x="332" y="166" width="88" height="28" rx="14" fill="#FFFFFF" />
+  <text x="376" y="184" text-anchor="middle" class="s" font-size="11.5" font-weight="800" fill="#B91C1C">OPEN  &#x2197;</text>
+</svg>
