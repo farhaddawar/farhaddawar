@@ -1,0 +1,99 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 326" width="900" height="326" role="img" aria-label="Security Focus and Certifications Bento Grid">
+  <defs>
+    <linearGradient id="canvasGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0B0F17" />
+      <stop offset="100%" stop-color="#0E1420" />
+    </linearGradient>
+    <style>
+      .sans { font-family: 'Segoe UI', -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif; }
+      .mono { font-family: 'JetBrains Mono', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; }
+      .glow-1 { animation: glowPulse 3.2s ease-in-out infinite; }
+      .glow-2 { animation: glowPulse 3.2s ease-in-out 1s infinite; }
+      .glow-3 { animation: glowPulse 3.2s ease-in-out 2s infinite; }
+      .scan { stroke-dasharray: 24 220; animation: scanMove 4s linear infinite; }
+      @keyframes glowPulse {
+        0%, 100% { opacity: 1; }
+        50% { opacity: 0.35; }
+      }
+      @keyframes scanMove {
+        from { stroke-dashoffset: 244; }
+        to { stroke-dashoffset: 0; }
+      }
+    </style>
+  </defs>
+
+  
+  <rect x="0" y="0" width="900" height="326" rx="20" fill="url(#canvasGrad)" stroke="#1E293B" stroke-width="1.2" />
+
+  
+
+  
+  <rect x="16" y="16" width="280" height="176" rx="16" fill="#101A28" stroke="#1E3A5F" stroke-width="1.2" />
+  <rect x="32" y="16" width="84" height="3" rx="1.5" fill="#38BDF8" class="glow-1" />
+  <circle cx="274" cy="38" r="4" fill="#38BDF8" class="glow-1" />
+  <text x="34" y="42" class="mono" font-size="10.5" font-weight="600" fill="#38BDF8">01 · MOBILE SECURITY</text>
+  <text x="34" y="68" class="sans" font-size="16" font-weight="700" fill="#F8FAFC">Mobile &amp; Native Security</text>
+  <line x1="34" y1="80" x2="278" y2="80" stroke="#1E293B" stroke-width="1" />
+  <text x="34" y="102" class="sans" font-size="12" fill="#CBD5E1">▸ Android VpnService &amp; Kotlin</text>
+  <text x="34" y="124" class="sans" font-size="12" fill="#CBD5E1">▸ Device Admin &amp; Foreground Guards</text>
+  <text x="34" y="146" class="sans" font-size="12" fill="#CBD5E1">▸ R8 / ProGuard Code Hardening</text>
+  <text x="34" y="168" class="sans" font-size="12" fill="#CBD5E1">▸ Privacy-First Local Telemetry</text>
+
+  
+  <rect x="310" y="16" width="280" height="176" rx="16" fill="#0F1F1D" stroke="#1B4339" stroke-width="1.2" />
+  <rect x="326" y="16" width="84" height="3" rx="1.5" fill="#34D399" class="glow-2" />
+  <circle cx="568" cy="38" r="4" fill="#34D399" class="glow-2" />
+  <text x="328" y="42" class="mono" font-size="10.5" font-weight="600" fill="#34D399">02 · ANTI-CENSORSHIP</text>
+  <text x="328" y="68" class="sans" font-size="16" font-weight="700" fill="#F8FAFC">Networking &amp; Stealth VPN</text>
+  <line x1="328" y1="80" x2="572" y2="80" stroke="#1E293B" stroke-width="1" />
+  <text x="328" y="102" class="sans" font-size="12" fill="#CBD5E1">▸ Xray / V2Ray Server Operations</text>
+  <text x="328" y="124" class="sans" font-size="12" fill="#CBD5E1">▸ VLESS · XTLS-Reality · Hysteria 2</text>
+  <text x="328" y="146" class="sans" font-size="12" fill="#CBD5E1">▸ Traffic Obfuscation &amp; Routing</text>
+  <text x="328" y="168" class="sans" font-size="12" fill="#CBD5E1">▸ Linux VPS Relay / Bridge Nodes</text>
+
+  
+  <rect x="604" y="16" width="280" height="176" rx="16" fill="#21131D" stroke="#4C1D35" stroke-width="1.2" />
+  <rect x="620" y="16" width="84" height="3" rx="1.5" fill="#FB7185" class="glow-3" />
+  <circle cx="862" cy="38" r="4" fill="#FB7185" class="glow-3" />
+  <text x="622" y="42" class="mono" font-size="10.5" font-weight="600" fill="#FB7185">03 · BACKEND SYSTEMS</text>
+  <text x="622" y="68" class="sans" font-size="16" font-weight="700" fill="#F8FAFC">Backend Architecture</text>
+  <line x1="622" y1="80" x2="866" y2="80" stroke="#1E293B" stroke-width="1" />
+  <text x="622" y="102" class="sans" font-size="12" fill="#CBD5E1">▸ Laravel REST APIs &amp; Sanctum</text>
+  <text x="622" y="124" class="sans" font-size="12" fill="#CBD5E1">▸ Spatie RBAC &amp; Admin Control</text>
+  <text x="622" y="146" class="sans" font-size="12" fill="#CBD5E1">▸ Parallel FCM Push (curl_multi)</text>
+  <text x="622" y="168" class="sans" font-size="12" fill="#CBD5E1">▸ Linux Server Hardening</text>
+
+  
+  <line x1="16" y1="204" x2="884" y2="204" stroke="#1E293B" stroke-width="1" />
+  <line x1="16" y1="204" x2="884" y2="204" stroke="#34D399" stroke-width="1.5" class="scan" />
+
+  
+
+  
+  <rect x="16" y="216" width="208" height="94" rx="14" fill="#111C2D" stroke="#1D4ED8" stroke-opacity="0.5" stroke-width="1.2" />
+  <rect x="30" y="230" width="62" height="20" rx="6" fill="#172A4A" />
+  <text x="61" y="244" text-anchor="middle" class="mono" font-size="10" font-weight="700" fill="#60A5FA">GOOGLE</text>
+  <text x="30" y="272" class="sans" font-size="13.5" font-weight="700" fill="#F8FAFC">Cybersecurity</text>
+  <text x="30" y="291" class="sans" font-size="11.5" fill="#94A3B8">Professional Certificate</text>
+
+  
+  <rect x="236" y="216" width="208" height="94" rx="14" fill="#15172B" stroke="#6366F1" stroke-opacity="0.5" stroke-width="1.2" />
+  <rect x="250" y="230" width="46" height="20" rx="6" fill="#232654" />
+  <text x="273" y="244" text-anchor="middle" class="mono" font-size="10" font-weight="700" fill="#818CF8">IBM</text>
+  <text x="250" y="272" class="sans" font-size="13.5" font-weight="700" fill="#F8FAFC">Cybersecurity</text>
+  <text x="250" y="291" class="sans" font-size="11.5" fill="#94A3B8">Certified Practitioner</text>
+
+  
+  <rect x="456" y="216" width="208" height="94" rx="14" fill="#241519" stroke="#F43F5E" stroke-opacity="0.5" stroke-width="1.2" />
+  <rect x="470" y="230" width="56" height="20" rx="6" fill="#3D1A23" />
+  <text x="498" y="244" text-anchor="middle" class="mono" font-size="10" font-weight="700" fill="#FB7185">PACKT</text>
+  <text x="470" y="272" class="sans" font-size="13.5" font-weight="700" fill="#F8FAFC">Ethical Hacking v12</text>
+  <text x="470" y="291" class="sans" font-size="11.5" fill="#94A3B8">Offensive Security Track</text>
+
+  
+  <rect x="676" y="216" width="208" height="94" rx="14" fill="#221C12" stroke="#F59E0B" stroke-opacity="0.5" stroke-width="1.2" />
+  <rect x="690" y="230" width="62" height="20" rx="6" fill="#3B2E14" />
+  <text x="721" y="244" text-anchor="middle" class="mono" font-size="10" font-weight="700" fill="#FBBF24">GOOGLE</text>
+  <text x="690" y="272" class="sans" font-size="13.5" font-weight="700" fill="#F8FAFC">Google AI Essentials</text>
+  <text x="690" y="291" class="sans" font-size="11.5" fill="#94A3B8">Applied AI &amp; Workflows</text>
+</svg>
